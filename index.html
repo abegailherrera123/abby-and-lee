@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -196,24 +197,46 @@
 
     <!-- 2. WELCOME MESSAGE & BLESSING -->
     <section id="welcome" class="py-20 sm:py-28 px-4 bg-ivory fade-in-section">
-        <div class="max-w-4xl mx-auto text-center">
-            <span class="uppercase tracking-[0.3em] text-xs text-gold-dark font-semibold">With Joyful Hearts</span>
-            <h2 class="font-serif text-4xl sm:text-5xl text-navy mt-2 mb-8">A Blessing & Invitation</h2>
+        <div class="max-w-5xl mx-auto">
+            <!-- Two-Column Responsive Layout: Portrait Left, Blessing Right -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mb-16">
+                <!-- Left Column: Featured Portrait with Offset Gold Frame -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm">
+                        <!-- Decorative Offset Gold Frame -->
+                        <div class="absolute -inset-2 sm:-inset-3 rounded-3xl border border-gold/50 translate-x-2 translate-y-2 pointer-events-none"></div>
+                        <div class="relative overflow-hidden rounded-3xl shadow-xl border border-gold/30 bg-navy-dark aspect-[3/4]">
+                            <img 
+                                src="IMG_20261217_165853.jpg" 
+                                alt="Abby & Lee sunset portrait" 
+                                class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                                onerror="this.onerror=null; this.src='https://placehold.co/600x800/1B2A4A/DFC795?text=Abby+%26+Lee';"
+                            />
+                        </div>
+                    </div>
+                </div>
 
-            <!-- Quote Card -->
-            <div class="relative bg-white border border-gold/25 rounded-3xl p-8 sm:p-12 shadow-sm mb-12">
-                <span class="font-serif text-6xl text-gold/30 leading-none block -mb-4">“</span>
-                <p class="font-serif italic text-xl sm:text-2xl md:text-3xl text-navy leading-relaxed max-w-2xl mx-auto">
-                    May this wedding be a blessing to each and every one of you here, as much as it becomes a blessing to us.
-                </p>
+                <!-- Right Column: Welcome Label, Heading, Blessing Quote & Note -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <span class="uppercase tracking-[0.3em] text-xs text-gold-dark font-semibold">Welcome</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl text-navy mt-2 mb-6">Our Story & Blessing</h2>
+
+                    <!-- Quote Card -->
+                    <div class="relative bg-white border border-gold/25 rounded-3xl p-6 sm:p-10 shadow-sm mb-8">
+                        <span class="font-serif text-5xl sm:text-6xl text-gold/30 leading-none block -mb-3 sm:-mb-4">“</span>
+                        <p class="font-serif italic text-xl sm:text-2xl text-navy leading-relaxed">
+                            May this wedding be a blessing to each and every one of you here, as much as it becomes a blessing to us.
+                        </p>
+                    </div>
+
+                    <p class="text-charcoal/85 text-base sm:text-lg leading-relaxed font-light">
+                        Together with our beloved parents, we joyfully invite you to witness and celebrate the beginning of our forever as we unite in holy matrimony before God, family, and friends. Your presence, prayers, and love mean the world to us as we step into this new chapter side by side.
+                    </p>
+                </div>
             </div>
 
-            <p class="text-charcoal/85 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto mb-12 font-light">
-                Together with our beloved parents, we joyfully invite you to witness and celebrate the beginning of our forever as we unite in holy matrimony before God, family, and friends.
-            </p>
-
             <!-- Parents Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto text-center">
                 <div class="bg-ivory-dark/60 border border-gold/20 rounded-2xl p-6 sm:p-8">
                     <p class="uppercase tracking-[0.2em] text-xs text-gold-dark font-semibold mb-3">Parents of the Groom</p>
                     <p class="font-serif text-2xl text-navy">Mr. Lolito T. Mata</p>
@@ -735,3 +758,4 @@
     </script>
 </body>
 </html>
+```
