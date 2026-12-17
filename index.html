@@ -665,7 +665,95 @@
         </div>
     </section>
 
-    <!-- 6. FOOTER -->
+        <!-- 6. PHOTO GALLERY (OUR MOMENTS) - Placed below Little Entourage -->
+    <section id="gallery" class="py-20 sm:py-28 px-4 bg-ivory-dark/40 fade-in-section">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-14">
+                <span class="uppercase tracking-[0.3em] text-xs text-gold-dark font-semibold">Captured Memories</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-navy mt-2">Our Moments</h2>
+            </div>
+
+            <!-- Responsive 2-Column Grid with 5th Photo Centered -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
+                <!-- Photo 1 -->
+                <div class="group cursor-pointer overflow-hidden rounded-3xl border border-gold/40 bg-white p-2 sm:p-3 shadow-sm hover:shadow-xl transition-all duration-300" onclick="openLightbox(0)">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] bg-navy-dark">
+                        <img
+                            src="IMG_20250920_165408.jpg"
+                            alt="Together Always"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x750/1B2A4A/DFC795?text=Together+Always';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                            <p class="font-serif italic text-ivory text-xl sm:text-2xl tracking-wide drop-shadow">Together Always</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 2 -->
+                <div class="group cursor-pointer overflow-hidden rounded-3xl border border-gold/40 bg-white p-2 sm:p-3 shadow-sm hover:shadow-xl transition-all duration-300" onclick="openLightbox(1)">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] bg-navy-dark">
+                        <img
+                            src="IMG20250318145612.jpg"
+                            alt="All Smiles"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x750/1B2A4A/DFC795?text=All+Smiles';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                            <p class="font-serif italic text-ivory text-xl sm:text-2xl tracking-wide drop-shadow">All Smiles</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 3 -->
+                <div class="group cursor-pointer overflow-hidden rounded-3xl border border-gold/40 bg-white p-2 sm:p-3 shadow-sm hover:shadow-xl transition-all duration-300" onclick="openLightbox(2)">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] bg-navy-dark">
+                        <img
+                            src="Screenshot_2026-12-17-22-10-07-431_com.miui.gallery-edit.jpg"
+                            alt="Starlit Walk"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x750/1B2A4A/DFC795?text=Starlit+Walk';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                            <p class="font-serif italic text-ivory text-xl sm:text-2xl tracking-wide drop-shadow">Starlit Walk</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 4 -->
+                <div class="group cursor-pointer overflow-hidden rounded-3xl border border-gold/40 bg-white p-2 sm:p-3 shadow-sm hover:shadow-xl transition-all duration-300" onclick="openLightbox(3)">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] bg-navy-dark">
+                        <img
+                            src="Screenshot_2026-12-17-22-09-23-571_com.miui.gallery-edit.jpg"
+                            alt="Golden Hour by the Sea"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x750/1B2A4A/DFC795?text=Golden+Hour+by+the+Sea';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                            <p class="font-serif italic text-ivory text-xl sm:text-2xl tracking-wide drop-shadow">Golden Hour by the Sea</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 5 (Centered in 2-Column Layout) -->
+                <div class="group cursor-pointer overflow-hidden rounded-3xl border border-gold/40 bg-white p-2 sm:p-3 shadow-sm hover:shadow-xl transition-all duration-300 sm:col-span-2 sm:w-1/2 sm:mx-auto" onclick="openLightbox(4)">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[4/5] bg-navy-dark">
+                        <img
+                            src="Screenshot_2026-12-17-22-14-34-817_com.miui.gallery-edit.jpg"
+                            alt="Sunset Laughter"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x750/1B2A4A/DFC795?text=Sunset+Laughter';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                            <p class="font-serif italic text-ivory text-xl sm:text-2xl tracking-wide drop-shadow">Sunset Laughter</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 7. FOOTER -->
     <footer class="bg-navy-dark text-ivory py-12 px-4 text-center border-t border-gold/20">
         <p class="font-script text-4xl sm:text-5xl text-gold-light mb-2">We can't wait to celebrate with you!</p>
         <p class="font-serif text-lg sm:text-xl tracking-widest text-ivory/90 mt-4">
@@ -673,6 +761,41 @@
         </p>
         <p class="text-xs text-ivory/40 mt-6 uppercase tracking-widest">With Love & Gratitude</p>
     </footer>
+
+        <!-- Interactive Photo Gallery Lightbox Modal -->
+    <div id="lightbox-modal" class="hidden fixed inset-0 z-[100] bg-navy-dark/95 backdrop-blur-sm items-center justify-center p-4" onclick="closeLightboxOnBackdrop(event)">
+        <!-- Close Button -->
+        <button onclick="closeLightbox()" aria-label="Close Gallery" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 rounded-full bg-ivory/10 hover:bg-gold/30 text-ivory flex items-center justify-center transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+
+        <!-- Previous Button -->
+        <button onclick="changeLightboxSlide(-1)" aria-label="Previous Photo" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-ivory/10 hover:bg-gold/30 text-ivory flex items-center justify-center transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+            </svg>
+        </button>
+
+        <!-- Lightbox Content -->
+        <div class="max-w-3xl w-full flex flex-col items-center">
+            <div class="relative max-h-[75vh] overflow-hidden rounded-2xl border border-gold/40 shadow-2xl bg-navy">
+                <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto object-contain"/>
+            </div>
+            <div class="mt-4 text-center">
+                <p id="lightbox-caption" class="font-serif italic text-xl sm:text-2xl text-gold-light"></p>
+                <p id="lightbox-counter" class="text-xs uppercase tracking-widest text-ivory/60 mt-1"></p>
+            </div>
+        </div>
+
+        <!-- Next Button -->
+        <button onclick="changeLightboxSlide(1)" aria-label="Next Photo" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-ivory/10 hover:bg-gold/30 text-ivory flex items-center justify-center transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+        </button>
+    </div>
 
     <!-- JavaScript for Interactivity -->
     <script>
